@@ -1,0 +1,350 @@
+[
+ {
+  "n": 1,
+  "title": "Starting the day",
+  "file": "lesson-01.mp3",
+  "date": "2026-12-26",
+  "phrases": [
+   [
+    "Good morning. How are you?",
+    "Buenos días. ¿Cómo estás?"
+   ],
+   [
+    "What are we doing today?",
+    "¿Qué vamos a hacer hoy?"
+   ],
+   [
+    "Where do you want me to start?",
+    "¿Dónde quieres que empiece?"
+   ],
+   [
+    "I can help you.",
+    "Te puedo ayudar."
+   ],
+   [
+    "The fairway.",
+    "La calle."
+   ],
+   [
+    "The green.",
+    "El green."
+   ],
+   [
+    "The sand trap.",
+    "La trampa de arena."
+   ],
+   [
+    "The grass",
+    "El césped."
+   ],
+   [
+    "The mower.",
+    "La podadora."
+   ],
+   [
+    "The blower.",
+    "La sopladora."
+   ],
+   [
+    "The rake.",
+    "El rastrillo."
+   ],
+   [
+    "I'm going to mow the green.",
+    "Voy a cortar el green."
+   ],
+   [
+    "We need to water here.",
+    "Necesitamos regar aquí."
+   ],
+   [
+    "Can you rake the sand trap?",
+    "¿Puedes rastrillar la trampa de arena?"
+   ],
+   [
+    "The mower needs gas.",
+    "La podadora necesita gasolina."
+   ],
+   [
+    "I already finished.",
+    "Ya terminé."
+   ],
+   [
+    "I already mowed the fairway.",
+    "Ya corté la calle."
+   ],
+   [
+    "Slower, please.",
+    "Más despacio, por favor."
+   ],
+   [
+    "Can you say that again?",
+    "¿Puedes repetirlo?"
+   ],
+   [
+    "How do you say this?",
+    "¿Cómo se dice esto?"
+   ],
+   [
+    "Can you show me?",
+    "¿Me puedes enseñar?"
+   ],
+   [
+    "Did I do it right?",
+    "¿Lo hice bien?"
+   ],
+   [
+    "Be careful!",
+    "¡Cuidado!"
+   ]
+  ]
+ },
+ {
+  "n": 2,
+  "title": "Water and irrigation",
+  "file": "lesson-02.mp3",
+  "date": "2026-12-26",
+  "phrases": [
+   [
+    "The sprinkler.",
+    "El aspersor."
+   ],
+   [
+    "The hose.",
+    "La manguera."
+   ],
+   [
+    "The valve.",
+    "La válvula."
+   ],
+   [
+    "The pipe.",
+    "El tubo."
+   ],
+   [
+    "The water.",
+    "El agua."
+   ],
+   [
+    "There's a leak.",
+    "Hay una fuga."
+   ],
+   [
+    "This sprinkler doesn't work.",
+    "Este aspersor no funciona."
+   ],
+   [
+    "It's too dry.",
+    "Está muy seco."
+   ],
+   [
+    "It's too wet.",
+    "Está muy mojado."
+   ],
+   [
+    "The pipe is broken.",
+    "El tubo está roto."
+   ],
+   [
+    "Turn on the water.",
+    "Abre el agua."
+   ],
+   [
+    "Turn off the water.",
+    "Cierra el agua."
+   ],
+   [
+    "How many minutes?",
+    "¿Cuántos minutos?"
+   ],
+   [
+    "Ten minutes.",
+    "Diez minutos."
+   ],
+   [
+    "Twenty minutes.",
+    "Veinte minutos."
+   ],
+   [
+    "Did you check the green?",
+    "¿Revisaste el green?"
+   ],
+   [
+    "Yes, there's a dry spot.",
+    "Sí, hay una mancha seca."
+   ],
+   [
+    "Do you want me to water it by hand?",
+    "¿Quieres que lo riegue a mano?"
+   ],
+   [
+    "Yes, please.",
+    "Sí, por favor."
+   ]
+  ]
+ },
+ {
+  "n": 3,
+  "title": "Mowing, time and numbers",
+  "file": "lesson-03.mp3",
+  "date": "2026-12-26",
+  "phrases": [
+   [
+    "The height of cut.",
+    "La altura de corte."
+   ],
+   [
+    "The blade.",
+    "La cuchilla."
+   ],
+   [
+    "The reel.",
+    "El carrete."
+   ],
+   [
+    "The clippings.",
+    "Los recortes."
+   ],
+   [
+    "The line.",
+    "La línea."
+   ],
+   [
+    "What time is it?",
+    "¿Qué hora es?"
+   ],
+   [
+    "It's six.",
+    "Son las seis."
+   ],
+   [
+    "It's seven thirty.",
+    "Son las siete y media."
+   ],
+   [
+    "We start at six.",
+    "Empezamos a las seis."
+   ],
+   [
+    "In an hour.",
+    "En una hora."
+   ],
+   [
+    "On the left.",
+    "A la izquierda."
+   ],
+   [
+    "On the right.",
+    "A la derecha."
+   ],
+   [
+    "Over there.",
+    "Por allá."
+   ],
+   [
+    "Hole number five.",
+    "El hoyo cinco."
+   ],
+   [
+    "Behind the green.",
+    "Detrás del green."
+   ],
+   [
+    "Which holes are left?",
+    "¿Cuáles hoyos faltan?"
+   ],
+   [
+    "Eight and nine are left.",
+    "Faltan el ocho y el nueve."
+   ],
+   [
+    "I'll do the nine.",
+    "Yo hago el nueve."
+   ],
+   [
+    "Great, thank you.",
+    "Perfecto, gracias."
+   ]
+  ]
+ },
+ {
+  "n": 4,
+  "title": "Small talk and yesterday",
+  "file": "lesson-04.mp3",
+  "date": "2026-12-26",
+  "phrases": [
+   [
+    "Where are you from?",
+    "¿De dónde eres?"
+   ],
+   [
+    "How long have you worked here?",
+    "¿Cuánto tiempo llevas trabajando aquí?"
+   ],
+   [
+    "Do you have family here?",
+    "¿Tienes familia aquí?"
+   ],
+   [
+    "I'm learning Spanish.",
+    "Estoy aprendiendo español."
+   ],
+   [
+    "Correct me, please.",
+    "Corrígeme, por favor."
+   ],
+   [
+    "How was your weekend?",
+    "¿Qué tal tu fin de semana?"
+   ],
+   [
+    "Very good. I rested.",
+    "Muy bien. Descansé."
+   ],
+   [
+    "It's very cold today.",
+    "Hace mucho frío hoy."
+   ],
+   [
+    "It's very hot.",
+    "Hace mucho calor."
+   ],
+   [
+    "It's going to rain.",
+    "Va a llover."
+   ],
+   [
+    "Yesterday I mowed the greens.",
+    "Ayer corté los greens."
+   ],
+   [
+    "I watered in the morning.",
+    "Regué en la mañana."
+   ],
+   [
+    "I raked all the sand traps.",
+    "Rastrillé todas las trampas."
+   ],
+   [
+    "What did you do yesterday?",
+    "¿Qué hiciste ayer?"
+   ],
+   [
+    "I worked on the fairways.",
+    "Trabajé en las calles."
+   ],
+   [
+    "Are we done?",
+    "¿Ya terminamos?"
+   ],
+   [
+    "See you tomorrow.",
+    "Nos vemos mañana."
+   ],
+   [
+    "Take care.",
+    "Cuídate."
+   ]
+  ]
+ }
+]
