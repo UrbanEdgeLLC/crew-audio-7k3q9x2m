@@ -1,102 +1,79 @@
 [
  {
   "n": 1,
-  "title": "Starting the day",
-  "file": "lesson-01.mp3",
-  "date": "2026-12-26",
+  "title": "How Spanish works",
+  "file": "lesson-01b.mp3",
+  "date": "2026-12-30",
   "phrases": [
    [
-    "Good morning. How are you?",
-    "Buenos días. ¿Cómo estás?"
-   ],
-   [
-    "What are we doing today?",
-    "¿Qué vamos a hacer hoy?"
-   ],
-   [
-    "Where do you want me to start?",
-    "¿Dónde quieres que empiece?"
-   ],
-   [
-    "I can help you.",
-    "Te puedo ayudar."
-   ],
-   [
-    "The fairway.",
-    "La calle."
-   ],
-   [
-    "The green.",
-    "El green."
-   ],
-   [
-    "The sand trap.",
-    "La trampa de arena."
-   ],
-   [
-    "The grass",
-    "El césped."
+    "Good morning.",
+    "Buenos días."
    ],
    [
     "The mower.",
     "La podadora."
    ],
    [
-    "The blower.",
-    "La sopladora."
-   ],
-   [
     "The rake.",
     "El rastrillo."
    ],
    [
-    "I'm going to mow the green.",
-    "Voy a cortar el green."
+    "The grass.",
+    "El césped."
    ],
    [
-    "We need to water here.",
-    "Necesitamos regar aquí."
+    "The fairway.",
+    "La calle."
    ],
    [
-    "Can you rake the sand trap?",
-    "¿Puedes rastrillar la trampa de arena?"
+    "To mow / cut.",
+    "Cortar."
    ],
    [
-    "The mower needs gas.",
-    "La podadora necesita gasolina."
+    "I mow.",
+    "Corto."
    ],
    [
-    "I already finished.",
-    "Ya terminé."
+    "You mow.",
+    "Cortas."
    ],
    [
-    "I already mowed the fairway.",
-    "Ya corté la calle."
+    "We mow.",
+    "Cortamos."
+   ],
+   [
+    "I'm going to mow.",
+    "Voy a cortar."
+   ],
+   [
+    "You're going to mow.",
+    "Vas a cortar."
+   ],
+   [
+    "We're going to mow.",
+    "Vamos a cortar."
+   ],
+   [
+    "To water.",
+    "Regar."
+   ],
+   [
+    "What are we going to do today?",
+    "¿Qué vamos a hacer hoy?"
+   ],
+   [
+    "Today we're going to water.",
+    "Hoy vamos a regar."
    ],
    [
     "Slower, please.",
     "Más despacio, por favor."
-   ],
-   [
-    "Can you say that again?",
-    "¿Puedes repetirlo?"
-   ],
-   [
-    "How do you say this?",
-    "¿Cómo se dice esto?"
-   ],
-   [
-    "Can you show me?",
-    "¿Me puedes enseñar?"
-   ],
-   [
-    "Did I do it right?",
-    "¿Lo hice bien?"
-   ],
-   [
-    "Be careful!",
-    "¡Cuidado!"
    ]
+  ],
+  "notes": [
+   "El or la: every thing is a masculine (el) or feminine (la) word. Both mean “the”. Ends in -a, usually la. Ends in -o, usually el. Otherwise learn the two together.",
+   "The ending says who: cortar (to mow), corto (I mow), cortas (you mow), cortamos (we mow).",
+   "Shortcut for what’s coming: voy a (I’m going to), vas a (you’re), vamos a (we’re), then the action word unchanged."
   ]
  },
  {

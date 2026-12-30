@@ -41,6 +41,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;heigh
 .c{display:flex;justify-content:space-between;align-items:center;margin-top:2px}
 .c button{min-width:52px;height:56px;display:grid;place-items:center;font-weight:700;font-size:.88rem}
 .c #play{width:56px;height:56px;border-radius:50%;background:var(--ink);color:#0b100d}
+#rate{font-weight:700;color:var(--acc);padding:2px 14px}
 #sheet{position:fixed;inset:0;background:#000a;display:flex;align-items:flex-end;z-index:2}
 #sheet[hidden],#bar[hidden]{display:none}
 .panel{width:100%;max-width:620px;margin:auto auto 0;max-height:85vh;overflow:auto;background:#172119;border-radius:26px 26px 0 0;padding:0 20px calc(env(safe-area-inset-bottom) + 24px)}
@@ -55,7 +56,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;heigh
 <div id="bar" hidden>
 <div class="np"><div class="art" id="cover"></div><div><div id="now"></div><div class="m">Profe Mateo</div></div></div>
 <input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Position">
-<div class="t"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+<div class="t"><span id="cur">0:00</span><button id="rate" aria-label="Playback speed">Speed 1×</button><span id="dur">0:00</span></div>
 <div class="c"><button id="prev" aria-label="Previous lesson"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 5v14L9 12zM5 5h3v14H5z"/></svg></button><button id="back">−15s</button>
 <button id="play" aria-label="Play"></button><button id="fwd">+15s</button><button id="next" aria-label="Next lesson"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M5 5v14l10-7zM16 5h3v14h-3z"/></svg></button></div>
 </div>
@@ -81,7 +82,7 @@ function load(k,at,go){
   mark();
   if('mediaSession' in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:'Lesson '+l.n+': '+l.title,artist:'Profe Mateo',album:'La Cuadrilla',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]});
   if(go)a.play().catch(()=>{});
-  set('at',{n:l.n,t:resume});
+  set('at',{n:l.n,f:l.file,t:resume});
 }
 const toggle=()=>a.paused?a.play().catch(()=>{}):a.pause();
 const skip=s=>{a.currentTime=Math.max(0,Math.min((a.duration||0),a.currentTime+s))};
@@ -91,12 +92,16 @@ $('back').onclick=()=>skip(-15);$('fwd').onclick=()=>skip(15);$('prev').onclick=
 $('seek').oninput=e=>{if(a.duration)a.currentTime=e.target.value/100*a.duration};
 a.onloadedmetadata=()=>{if(resume&&resume<a.duration-5)a.currentTime=resume;resume=0;$('dur').textContent=fmt(a.duration)};
 a.ontimeupdate=()=>{$('cur').textContent=fmt(a.currentTime);const pc=a.duration?a.currentTime/a.duration*100:0;$('seek').value=pc;$('seek').style.setProperty('--p',pc+'%');
-  if(i>=0&&!a.paused&&Math.abs(a.currentTime-saved)>3){saved=a.currentTime;set('at',{n:L[i].n,t:saved})}};
+  if(i>=0&&!a.paused&&Math.abs(a.currentTime-saved)>3){saved=a.currentTime;set('at',{n:L[i].n,f:L[i].file,t:saved})}};
 a.onplay=()=>{$('play').innerHTML=ICON.pause;$('play').setAttribute('aria-label','Pause');mark()};
-a.onpause=()=>{$('play').innerHTML=ICON.play;$('play').setAttribute('aria-label','Play');mark();if(i>=0&&a.currentTime)set('at',{n:L[i].n,t:a.currentTime})};
+a.onpause=()=>{$('play').innerHTML=ICON.play;$('play').setAttribute('aria-label','Play');mark();if(i>=0&&a.currentTime)set('at',{n:L[i].n,f:L[i].file,t:a.currentTime})};
 a.onended=()=>step(1);
 if('mediaSession' in navigator){const h=(n,f)=>{try{navigator.mediaSession.setActionHandler(n,f)}catch(e){}};
   h('play',()=>a.play());h('pause',()=>a.pause());h('seekbackward',()=>skip(-15));h('seekforward',()=>skip(15));h('previoustrack',()=>step(-1));h('nexttrack',()=>step(1))}
+const RATES=[1,0.85,0.7];
+function rate(r){if(!RATES.includes(r))r=1;a.defaultPlaybackRate=a.playbackRate=r;$('rate').textContent='Speed '+r+'×';set('rate',r)}
+$('rate').onclick=()=>rate(RATES[(RATES.indexOf(a.playbackRate)+1)%RATES.length]);
+rate(get('rate'));
 let sig='';
 function mark(){
   document.querySelectorAll('.l').forEach(c=>c.classList.toggle('on',i>=0&&+c.dataset.n===L[i].n));
@@ -107,6 +112,7 @@ function mark(){
   h.setAttribute('aria-label',(a.paused?'Play lesson ':'Pause lesson ')+l.n+': '+l.title);
 }
 function phrases(l){$('stitle').textContent=l.title;const box=$('phrases');box.textContent='';
+  (l.notes||[]).forEach(x=>el('div',x,box,'p'));
   l.phrases.forEach(p=>{const d=el('div','',box,'p');el('strong',p[1],d).lang='es';el('div',p[0],d,'m')});
   $('sheet').hidden=false;document.body.style.overflow='hidden';$('close').focus()}
 const shut=()=>{$('sheet').hidden=true;document.body.style.overflow=''};
@@ -122,7 +128,7 @@ function refresh(){fetch('lessons.json',{cache:'no-store'}).then(r=>r.json()).th
     b.onclick=()=>k===i?toggle():load(k,0,true);
     el('button','Words',c,'words').onclick=()=>phrases(l)});
   if(playing!==null){i=L.findIndex(l=>l.n===playing);mark()}
-  else{const at=get('at'),k=at?L.findIndex(l=>l.n===at.n):-1;load(k<0?0:k,k<0?0:at.t,false)}
+  else{const at=get('at'),k=at?L.findIndex(l=>l.n===at.n):-1;load(k<0?0:k,k<0||at.f!==L[k].file?0:at.t,false)}
 }).catch(()=>{if(!sig)$('list').textContent='Could not load lessons. Check your connection and reopen.'})}
 refresh();document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 </script></body></html>
