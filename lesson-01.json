@@ -1,0 +1,222 @@
+{
+"steps": [
+[
+"say",
+"I'm Profe Mateo. Today we go slow. You don't need to memorize everything. You only need to understand three ideas, and I'll explain why each one works. When I ask a question, answer out loud. If you need more time, just pause me."
+],
+[
+"say",
+"First, a greeting. Good morning."
+],
+[
+"es",
+"Buenos días."
+],
+[
+"say",
+"Idea one. Why does the word [the] change? In Spanish, every thing is either a masculine word or a feminine word. It has nothing to do with the thing itself. It's just how the word works. Masculine words use [el]. Feminine words use [la]. Both mean: the."
+],
+[
+"say",
+"A good clue: words ending in [a] usually take [la]. The mower ends in [a], so it's:"
+],
+[
+"es",
+"La podadora."
+],
+[
+"say",
+"Words ending in [o] usually take [el]. The rake ends in [o], so it's:"
+],
+[
+"es",
+"El rastrillo."
+],
+[
+"say",
+"Some words don't give you a clue, so learn them together with their [el] or [la], like one word. The grass:"
+],
+[
+"es",
+"El césped."
+],
+[
+"say",
+"And the fairway:"
+],
+[
+"es",
+"La calle."
+],
+[
+"ask",
+"Your turn. Say: the mower.",
+"La podadora."
+],
+[
+"ask",
+"The grass.",
+"El césped."
+],
+[
+"ask",
+"The rake.",
+"El rastrillo."
+],
+[
+"ask",
+"The fairway.",
+"La calle."
+],
+[
+"say",
+"Idea two. Why do action words change? In English you say: I mow, we mow. The word mow stays the same, and another word tells you who. In Spanish, the end of the action word tells you who. The basic word, to cut or to mow, is:"
+],
+[
+"es",
+"Cortar."
+],
+[
+"say",
+"Take off the ending, and you're left with [cort]. Now add an ending that says who. For I, add [o]."
+],
+[
+"es",
+"Corto."
+],
+[
+"say",
+"That one word means: I mow. For you, talking to a coworker, add [as]."
+],
+[
+"es",
+"Cortas."
+],
+[
+"say",
+"For we, add [amos]."
+],
+[
+"es",
+"Cortamos."
+],
+[
+"ask",
+"Say: we mow.",
+"Cortamos."
+],
+[
+"ask",
+"Say: I mow.",
+"Corto."
+],
+[
+"ask",
+"Now ask your coworker: you mow?",
+"¿Cortas?"
+],
+[
+"ask",
+"Put it together. Say: I mow the grass.",
+"Corto el césped."
+],
+[
+"say",
+"Idea three. This is the shortcut, and it's the one to use this week. To say what you're going to do, you only need to change a small word in front. The action word stays the same. I'm going to is:"
+],
+[
+"es",
+"Voy a."
+],
+[
+"say",
+"So: I'm going to mow."
+],
+[
+"es",
+"Voy a cortar."
+],
+[
+"say",
+"Notice that [cortar] didn't change. The word [voy] already says it's me. You're going to is [vas a]. We're going to is [vamos a]."
+],
+[
+"es",
+"Vas a cortar."
+],
+[
+"es",
+"Vamos a cortar."
+],
+[
+"say",
+"Another action word. To water:"
+],
+[
+"es",
+"Regar."
+],
+[
+"ask",
+"Say: I'm going to water.",
+"Voy a regar."
+],
+[
+"ask",
+"We're going to water.",
+"Vamos a regar."
+],
+[
+"ask",
+"I'm going to mow the fairway.",
+"Voy a cortar la calle."
+],
+[
+"say",
+"Now a real conversation. You want to ask: what are we going to do today? What is [qué]. To do is [hacer]. Today is [hoy]."
+],
+[
+"es",
+"¿Qué vamos a hacer hoy?"
+],
+[
+"say",
+"Listen to your coworker answer."
+],
+[
+"es",
+"Hoy vamos a regar."
+],
+[
+"say",
+"That means: today we're going to water. Now you try the whole thing."
+],
+[
+"ask",
+"Say good morning.",
+"Buenos días."
+],
+[
+"ask",
+"Ask what we're going to do today.",
+"¿Qué vamos a hacer hoy?"
+],
+[
+"ask",
+"Your coworker asks, [¿Vas a cortar la calle?] That means, are you going to mow the fairway? Answer: yes, I'm going to mow the fairway.",
+"Sí, voy a cortar la calle."
+],
+[
+"say",
+"Last one. When someone talks too fast, say: slower, please."
+],
+[
+"es",
+"Más despacio, por favor."
+],
+[
+"say",
+"That's the lesson. Remember: [el] or [la] goes with the word. The ending says who. And [voy a] is your shortcut. At work this week, try just one: [¿Qué vamos a hacer hoy?]. Play this again before moving on. That's how it sticks. Hasta luego."
+]
+]
+}

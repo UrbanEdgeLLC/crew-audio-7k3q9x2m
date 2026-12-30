@@ -1,0 +1,30 @@
+# usage: python3 make.txt lesson.json out.mp3   (run next to kokoro-v1.0.onnx and voices-v1.0.bin)
+# TEACHING format. lesson.json: {"steps":[ step, ... ]}
+#  ["say","English explanation. Put every Spanish word in [brackets] so the Spanish voice says it."]
+#  ["es","Frase en español."]          new word/phrase: slow, repeat pause, slow again, repeat pause, natural, pause
+#  ["ask","English question","Respuesta."]  learner answers in a long pause, then hears the answer
+#  ["pause",seconds]
+import sys, json, re, subprocess, numpy as np, soundfile as sf
+from kokoro_onnx import Kokoro
+L=json.load(open(sys.argv[1])); k=Kokoro("kokoro-v1.0.onnx","voices-v1.0.bin"); SR=24000; out=[]
+def sil(s): out.append(np.zeros(int(SR*s),dtype=np.float32))
+def say(t,v,lang,speed):
+    a,sr=k.create(t,voice=v,speed=speed,lang=lang); assert sr==SR; out.append(a.astype(np.float32)); return len(a)/SR
+for st in L["steps"]:
+    if st[0]=="say":
+        for i,part in enumerate(re.split(r"\[(.*?)\]",st[1])):
+            part=part.strip()
+            if not re.search(r"\w",part): continue
+            if i%2: sil(0.25); say(part,"ef_dora","es",0.72); sil(0.35)
+            else: say(part,"am_michael","en-us",0.9)
+        sil(1.0)
+    elif st[0]=="es":
+        d=say(st[1],"ef_dora","es",0.65); sil(d+1.2)
+        d=say(st[1],"ef_dora","es",0.65); sil(d+1.2)
+        d=say(st[1],"em_alex","es",0.85); sil(d+1.0)
+    elif st[0]=="ask":
+        say(st[1],"am_michael","en-us",0.9); sil(5.5)
+        say(st[2],"ef_dora","es",0.72); sil(2.0)
+    else: sil(st[1])
+sf.write("tmp.wav",np.concatenate(out),SR)
+subprocess.run(["ffmpeg","-y","-loglevel","error","-i","tmp.wav","-af","loudnorm=I=-16:TP=-1.5","-ar","44100","-b:a","64k",sys.argv[2]],check=True)
